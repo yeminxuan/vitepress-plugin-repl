@@ -5,7 +5,9 @@ import { createRoot } from "react-dom/client";
 import { setVeauryOptions } from 'veaury'
 // React组件ReactButton
 import { ref,onMounted } from "vue";
-import { Repl } from "../repl-react/src/Repl";
+import { Repl } from "repl-react";
+// repl-react 主入口只会自动引入 repl-react.css，CodeMirror 编辑器样式需要单独引入
+import "repl-react/codemirror-editor.css";
 interface Props {
   code: string
 }

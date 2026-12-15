@@ -2,9 +2,7 @@ import { defineConfig } from "vite";
 import vue from "@vitejs/plugin-vue";
 import react from "@vitejs/plugin-react";
 import veauryVitePlugins from "veaury/vite";
-import reactReplConfig from "./repl-react/vite.config";
 export default defineConfig({
-  ...reactReplConfig,
   base: "./",
   plugins: [
     vue(),
@@ -22,6 +20,7 @@ export default defineConfig({
     }),
   ],
   build: {
+    target: "esnext",
     lib: {
       entry: "./node/index.ts",
       name: "vitepress-plugin-repl",
