@@ -1,0 +1,4 @@
+[submodule "repl-react"]
+	path = repl-react
+	url = https://github.com/yeminxuan/repl-react.git
+	branch = no-alias

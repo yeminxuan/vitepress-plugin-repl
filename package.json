@@ -21,7 +21,7 @@
     "fflate": "^0.8.0",
     "markdown-it": "^13.0.1",
     "markdown-it-container": "4.0.0",
-    "repl-react": "file:../repl-react/repl-react-0.0.8-beta.2.tgz"
+    "repl-react": "file:./repl-react"
   },
   "peerDependencies": {
     "@vue/repl": "4.6.3",
